@@ -1,0 +1,6 @@
+*.csv
+.ipynb_checkpoints/
+Resultados_Econometria_II_sin_particion/
+__pycache__/
+.venv/
+.env
